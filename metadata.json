@@ -1,0 +1,6 @@
+{
+  "name": "Calculator+",
+  "description": "A premium minimalist calculator application featuring elegant typography, fluid transitions, basic operations, and an expandable scientific mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
